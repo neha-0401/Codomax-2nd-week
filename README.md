@@ -38,3 +38,11 @@ Cybersecurity Internship Student
 ## Version Control
 
 This project is managed using Git and GitHub.
+<<<<<<< HEAD
+Conflict Practice: Version AO
+=======
+
+Conflict Practice: Version A
+
+Conflict Practice: Version B
+>>>>>>> conflict-branch-b
