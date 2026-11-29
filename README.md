@@ -35,3 +35,6 @@ track changes, manage branches, and collaborate using GitHub.
 
 Cybersecurity Internship Student
 
+## Version Control
+
+This project is managed using Git and GitHub.
